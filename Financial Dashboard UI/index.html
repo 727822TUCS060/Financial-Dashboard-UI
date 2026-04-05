@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h2>Financial Dashboard</h2>
+    <div>
+      Role:
+      <select id="role">
+        <option value="viewer">Viewer</option>
+        <option value="admin">Admin</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card"><h3>Total Balance</h3><p id="balance">0</p></div>
+    <div class="card"><h3>Total Income</h3><p id="income">0</p></div>
+    <div class="card"><h3>Total Expense</h3><p id="expense">0</p></div>
+  </div>
+
+  <div class="chart">
+    <h3>Balance Trend</h3>
+    <canvas id="trendChart"></canvas>
+  </div>
+
+  <div class="transactions">
+    <h3>Transactions</h3>
+
+    <div id="controls">
+      <input type="text" id="search" placeholder="Search...">
+      <select id="filterType">
+        <option value="all">All</option>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button class="add" onclick="addTransaction()">Add</button>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Amount</th>
+          <th>Category</th>
+          <th>Type</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <div class="insights">
+    <h3>Insights</h3>
+    <p id="insight1"></p>
+    <p id="insight2"></p>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

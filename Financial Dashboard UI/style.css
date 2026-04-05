@@ -1,0 +1,86 @@
+:root{
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#f1f5f9;
+  --accent:#38bdf8;
+  --income:#22c55e;
+  --expense:#ef4444;
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.container{padding:20px}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:15px;
+  border-radius:10px;
+}
+
+.chart{
+  margin-top:20px;
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+}
+
+.transactions{margin-top:20px}
+
+.table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th,td{
+  padding:10px;
+  border-bottom:1px solid #334155;
+}
+
+button{
+  padding:6px 10px;
+  margin:5px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.add{background:var(--accent)}
+.edit{background:orange}
+.delete{background:red;color:white}
+
+input,select{
+  padding:5px;
+  margin:5px;
+}
+
+.insights{
+  margin-top:20px;
+  background:var(--card);
+  padding:15px;
+  border-radius:10px;
+}
+
+@media(max-width:600px){
+  .header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
